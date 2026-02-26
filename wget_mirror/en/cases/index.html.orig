@@ -1,0 +1,891 @@
+
+
+
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta name="author" content="Creative Commons"/>
+    <meta name="description" content="This database contains case law and legal scholarship about CC licenses and the issues that relate to their enforceability and interpretation."/>
+    <!-- TODO: Decide whether the keywords in the meta tag need to be translated -->
+    <meta name="keywords" content="Creative Commons, legal database, case law, CC licenses, legal scholarship, enforceability, legal tools, open access, intellectual property"/>
+    <title>CC Legal Database</title>
+    <link rel="icon" href="/static/favicon.9dc391509c85.ico"/>
+    <link rel="stylesheet" href="/static/webpack_files/css/index.0dcf93c8089a.css" type="text/css" media="all">
+    <meta property="og:url" content="https://legaldb.creativecommons.org/" />
+    <meta property="og:title" content="Creative Commons Legal Database" />
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Explore the Creative Commons Legal Database, a comprehensive resource on legal cases and disputes related to Creative Commons tools and licenses. This database includes case law and legal scholarship that relates to Creative Commons legal tools." />
+    <meta property="og:image" content="/static/cc_legal_db.90500d736a91.png" />
+    <meta property="og:locale" content="" />
+  </head>
+  <body>
+    
+
+<header class="container">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="has-text-black" href="/en/">
+        <img src="/static/logo.d6336c44eac1.svg" alt="CC legal database logo">
+      </a>
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+    <div class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="/en/cases/">Cases</a>
+        <a class="navbar-item" href="/en/scholarship/">Scholarship</a>
+        <a class="navbar-item" href="/en/faq/">FAQ</a>
+
+        <!-- Language Dropdown -->
+        <div class="navbar-item">
+          <form action="/set_language/" method="post">
+            <input type="hidden" name="csrfmiddlewaretoken" value="y5xg97kElAxaaYtRJOymrHixS9hKRifb9dUMT8Dl3DAGtGNhb4QuXwaSBOAclqfS">
+            <div class="select">
+              <select name="language" onchange="this.form.submit()" aria-label="Select language">
+                <option disabled>Languages available</option>
+                
+                
+                
+                  <option value="en"
+                          selected>
+                    English
+                  </option>
+                
+                  <option value="es"
+                          >
+                    Spanish
+                  </option>
+                
+              </select>
+            </div>
+            <input type="hidden" name="next" value="/en/cases/">
+          </form>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+    
+<section class="hero case">
+  <div class="container">
+    
+
+<nav class="breadcrumb caption bold" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="/en/">Home</a></li>
+
+    
+      <li class="is-active"  aria-current="page"><a>Cases</a></li>
+
+    
+  </ul>
+</nav>
+
+
+    <h1 class="hero-title title is-2">Cases</h1>
+    <div class="case-holder">
+      <div class="contribute-card">
+        <article class="card entry-post link no-border">
+          <a href="/en/cases/submit/" class="has-background-tomato">
+            <span class="card-content has-bottom-link">
+              <h2 class="card-title">Contribute</h2>
+              <span class="content">Do you want to submit a legal dispute to the database?</span>
+              <strong class="link-arrow">Submit a case <i class="icon chevron-right"></i></strong>
+            </span>
+          </a>
+        </article>
+      </div>
+      <p class="hero-description body-big">
+        Here you will find information on litigation that involves or directly affects Creative Commons legal tools. Click on the link to each case name for more details on the dispute.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="cases">
+  <div class="container">
+    <form id="search" role="search" method="get">
+      
+
+<section class="columns is-gapless is-vcentered margin-top-big margin-bottom-small" aria-label="Search and Filters">
+  <div class="column is-8">
+    <div role="search" method="get" class="field has-addons" aria-label="Search form">
+    <div class="field has-addons">
+      <div class="control has-icons-left search-input">
+        <label for="id_keywords" class="is-sr-only">Search: </label>
+          
+          <input type="text" name="keywords" minlength="3" placeholder="Search for..." class="input" id="id_keywords">
+        <span class="icon is-left"><i class="icon search"></i></span>
+      </div>
+      <div class="control is-4">
+        <button type="submit" class="button small">Search</button>
+      </div>
+    </div>
+    
+  </div>
+  <div class="column">
+    <strong id="tags-filter" class="tags-filter margin-left-normal">
+      <span id="tags-hide">Hide topic filters <i class="icon chevron-up"></i></span>
+      <span id="tags-show" class="is-hidden">Show topic filters <i class="icon chevron-down"></i></span>
+    </strong>
+  </div>
+</section>
+
+
+      <div id="tags" aria-expanded="true">
+      
+        <label for="tag-check-1" id="tag-label-1"
+               class="button tag case margin-right-small margin-vertical-smaller"
+               role="checkbox" aria-checked="false"
+               >
+          Attribution
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-1"
+                 value="Attribution"
+                 
+                 hidden>
+        </label>
+      
+        <label for="tag-check-2" id="tag-label-2"
+               class="button tag case margin-right-small margin-vertical-smaller"
+               role="checkbox" aria-checked="false"
+               >
+          Education
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-2"
+                 value="Education"
+                 
+                 hidden>
+        </label>
+      
+        <label for="tag-check-3" id="tag-label-3"
+               class="button tag case margin-right-small margin-vertical-smaller"
+               role="checkbox" aria-checked="false"
+               >
+          Music
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-3"
+                 value="Music"
+                 
+                 hidden>
+        </label>
+      
+        <label for="tag-check-4" id="tag-label-4"
+               class="button tag case margin-right-small margin-vertical-smaller"
+               role="checkbox" aria-checked="false"
+               >
+          NoDerivatives
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-4"
+                 value="NoDerivatives"
+                 
+                 hidden>
+        </label>
+      
+        <label for="tag-check-5" id="tag-label-5"
+               class="button tag case margin-right-small margin-vertical-smaller"
+               role="checkbox" aria-checked="false"
+               >
+          NonCommercial
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-5"
+                 value="NonCommercial"
+                 
+                 hidden>
+        </label>
+      
+        <label for="tag-check-6" id="tag-label-6"
+               class="button tag case margin-right-small margin-vertical-smaller"
+               role="checkbox" aria-checked="false"
+               >
+          Photograph
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-6"
+                 value="Photograph"
+                 
+                 hidden>
+        </label>
+      
+        <label for="tag-check-7" id="tag-label-7"
+               class="button tag case margin-right-small margin-vertical-smaller"
+               role="checkbox" aria-checked="false"
+               >
+          ShareAlike
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-7"
+                 value="ShareAlike"
+                 
+                 hidden>
+        </label>
+      
+      </div>
+    </form>
+
+    <div class="margin-vertical-big table-container">
+      <table class="table is-bordered is-striped is-fullwidth">
+        <thead>
+          <tr>
+            <th>Country</th>
+            <th>Case name</th>
+            <th>License</th>
+            <th>Year of resolution</th>
+          </tr>
+        </thead>
+        <tbody>
+        
+          <tr>
+            <td>Belgium</td>
+            <td><a href="/en/cases/1/" class="has-text-dark-slate-blue">Linchôdmapwa v L&#x27;asbl Festival de Theatre de Spa</a> </td>
+            <td class="is-narrow">
+               CC BY-NC-ND 
+            </td>
+            <td class="number-cell">2010</td>
+          </tr>
+        
+          <tr>
+            <td>Germany</td>
+            <td><a href="/en/cases/5/" class="has-text-dark-slate-blue">Gerlachs v DVU</a> </td>
+            <td class="is-narrow">
+               CC BY-SA 
+            </td>
+            <td class="number-cell">2010</td>
+          </tr>
+        
+          <tr>
+            <td>Germany</td>
+            <td><a href="/en/cases/12/" class="has-text-dark-slate-blue">Spirit Legal LLP v Redacted Parties</a> </td>
+            <td class="is-narrow">
+               <span class="has-text-grey">Unknown</span>
+              
+            </td>
+            <td class="number-cell">2016</td>
+          </tr>
+        
+          <tr>
+            <td>Spain</td>
+            <td><a href="/en/cases/10/" class="has-text-dark-slate-blue">SGAE v Fernandez</a> </td>
+            <td class="is-narrow">
+               <span class="has-text-grey">Unknown</span>
+              
+            </td>
+            <td class="number-cell">2006</td>
+          </tr>
+        
+          <tr>
+            <td>Spain</td>
+            <td><a href="/en/cases/11/" class="has-text-dark-slate-blue">SGAE v Luis</a> </td>
+            <td class="is-narrow">
+               <span class="has-text-grey">Unknown</span>
+              
+            </td>
+            <td class="number-cell">2005</td>
+          </tr>
+        
+          <tr>
+            <td>Israel</td>
+            <td><a href="/en/cases/13/" class="has-text-dark-slate-blue">Avi Re&#x27;uveni v Mapa Inc.</a> </td>
+            <td class="is-narrow">
+               CC BY-NC-ND 
+            </td>
+            <td class="number-cell"></td>
+          </tr>
+        
+          <tr>
+            <td>Israel</td>
+            <td><a href="/en/cases/9/" class="has-text-dark-slate-blue">No. 71036 v Newspaper</a> </td>
+            <td class="is-narrow">
+               CC BY-SA 
+            </td>
+            <td class="number-cell">2011</td>
+          </tr>
+        
+          <tr>
+            <td>Netherlands</td>
+            <td><a href="/en/cases/3/" class="has-text-dark-slate-blue">Curry v Audax</a> </td>
+            <td class="is-narrow">
+               CC BY-NC-SA 
+            </td>
+            <td class="number-cell">2006</td>
+          </tr>
+        
+          <tr>
+            <td>Netherlands</td>
+            <td><a href="/en/cases/159/" class="has-text-dark-slate-blue">ECLI:NL:RBMNE:2021:5887</a> </td>
+            <td class="is-narrow">
+               CC BY-SA 4.0 
+            </td>
+            <td class="number-cell">2021</td>
+          </tr>
+        
+          <tr>
+            <td>United States Minor Outlying Islands</td>
+            <td><a href="/en/cases/150/" class="has-text-dark-slate-blue">Philpot v. Santos</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0, BY 2.0 
+            </td>
+            <td class="number-cell"></td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/2/" class="has-text-dark-slate-blue">Chang v Virgin Mobile and Creative Commons</a> </td>
+            <td class="is-narrow">
+               CC BY-NC-ND 
+            </td>
+            <td class="number-cell">2009</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/4/" class="has-text-dark-slate-blue">Drauglis v Kappa Map Group</a> </td>
+            <td class="is-narrow">
+               CC BY-SA 
+            </td>
+            <td class="number-cell">2015</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/18/" class="has-text-dark-slate-blue">Eldred v. Ashcroft</a> </td>
+            <td class="is-narrow">
+               <span class="has-text-grey">Unknown</span>
+              
+            </td>
+            <td class="number-cell">2003</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/21/" class="has-text-dark-slate-blue">GateHouse Media, Inc. v. That’s Great News, LLC</a> </td>
+            <td class="is-narrow">
+               CC-BY-NC-ND 3.0 
+            </td>
+            <td class="number-cell">2010</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/15/" class="has-text-dark-slate-blue">Great Minds v FedEx Office</a> </td>
+            <td class="is-narrow">
+               CC BY-NC-SA 
+            </td>
+            <td class="number-cell">2018</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/14/" class="has-text-dark-slate-blue">Great Minds v Office Depot</a> </td>
+            <td class="is-narrow">
+               CC BY-NC-SA 
+            </td>
+            <td class="number-cell">2019</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/6/" class="has-text-dark-slate-blue">Internet Brands v Holliday</a> </td>
+            <td class="is-narrow">
+               CC BY-SA 
+            </td>
+            <td class="number-cell">2012</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/8/" class="has-text-dark-slate-blue">Jacobsen v Katzer</a> </td>
+            <td class="is-narrow">
+               <span class="has-text-grey">Unknown</span>
+              
+            </td>
+            <td class="number-cell">2010</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/89/" class="has-text-dark-slate-blue">Lasica v. America Online, Inc.</a> </td>
+            <td class="is-narrow">
+               CC BY-NC 2.0 
+            </td>
+            <td class="number-cell">2016</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/90/" class="has-text-dark-slate-blue">Lisa Coppola, LLC v. Higbee</a> </td>
+            <td class="is-narrow">
+               CC BY-SA 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/91/" class="has-text-dark-slate-blue">Philpot v. 420 Magazine, Inc.</a> </td>
+            <td class="is-narrow">
+               <span class="has-text-grey">Unknown</span>
+              
+            </td>
+            <td class="number-cell">2015</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/136/" class="has-text-dark-slate-blue">Philpot v. Alpha Media USA, LLC</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0, BY 2.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/26/" class="has-text-dark-slate-blue">Philpot v. Alternet Media</a> </td>
+            <td class="is-narrow">
+               CC-BY 2.0 
+            </td>
+            <td class="number-cell">2018</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/92/" class="has-text-dark-slate-blue">Philpot v. Baltimore Post-Examiner</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 unported 
+            </td>
+            <td class="number-cell"></td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/137/" class="has-text-dark-slate-blue">Philpot v. Blackbird Production Partners LLC</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/138/" class="has-text-dark-slate-blue">Philpot v. Brown</a> </td>
+            <td class="is-narrow">
+               CC BY 2.0 
+            </td>
+            <td class="number-cell">2021</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/139/" class="has-text-dark-slate-blue">Philpot v. CalNews, Inc.</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0, BY 2.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/140/" class="has-text-dark-slate-blue">Philpot v. Citizen Outreach Foundation, Inc.</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 
+            </td>
+            <td class="number-cell"></td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/141/" class="has-text-dark-slate-blue">Philpot v. Contemporary Media, Inc.</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/142/" class="has-text-dark-slate-blue">Philpot v. Cumulus Media Inc.</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0, BY 2.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/143/" class="has-text-dark-slate-blue">Philpot v. Denver Dispensary LLC</a> </td>
+            <td class="is-narrow">
+               CC BY 2.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/93/" class="has-text-dark-slate-blue">Philpot v. Emmis Operating Co.</a> </td>
+            <td class="is-narrow">
+               CC BY 2.0 
+            </td>
+            <td class="number-cell">2019</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/144/" class="has-text-dark-slate-blue">Philpot v. Funny or Die Media, Inc.</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 
+            </td>
+            <td class="number-cell">2021</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/145/" class="has-text-dark-slate-blue">Philpot v. Future Health, Inc. et al</a> </td>
+            <td class="is-narrow">
+               BY-SA 2.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/146/" class="has-text-dark-slate-blue">Philpot v. Independent Journal Review</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 
+            </td>
+            <td class="number-cell"></td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/94/" class="has-text-dark-slate-blue">Philpot v. Kos Media LLC</a> </td>
+            <td class="is-narrow">
+               CC BY 2.0 
+            </td>
+            <td class="number-cell">2019</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/147/" class="has-text-dark-slate-blue">Philpot v. Lending Tree, LLC</a> </td>
+            <td class="is-narrow">
+               CC BY 2.0 
+            </td>
+            <td class="number-cell"></td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/17/" class="has-text-dark-slate-blue">Philpot v LM Communications</a> </td>
+            <td class="is-narrow">
+               CC BY 2.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/16/" class="has-text-dark-slate-blue">Philpot v Media Research Center</a> </td>
+            <td class="is-narrow">
+               CC BY 3.0 
+            </td>
+            <td class="number-cell">2018</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/25/" class="has-text-dark-slate-blue">Philpot v. Music Times LLC</a> </td>
+            <td class="is-narrow">
+               CC-BY-SA 3.0 unported 
+            </td>
+            <td class="number-cell">2017</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/95/" class="has-text-dark-slate-blue">Philpot v. MyArea Network, Inc.</a> </td>
+            <td class="is-narrow">
+               CC BY 2.0, CC BY-SA 3.0 
+            </td>
+            <td class="number-cell"></td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/148/" class="has-text-dark-slate-blue">Philpot v. Nerger</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/28/" class="has-text-dark-slate-blue">Philpot v. New Orleans Tourism Mktg. Corp.</a> </td>
+            <td class="is-narrow">
+               CC-BY 2.0 
+            </td>
+            <td class="number-cell">2019</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/149/" class="has-text-dark-slate-blue">Philpot v. Rocking M Media, LLC et al</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/96/" class="has-text-dark-slate-blue">Philpot v. Rural Media Grp., Inc.</a> </td>
+            <td class="is-narrow">
+               CC BY 2.0 
+            </td>
+            <td class="number-cell">2015</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/97/" class="has-text-dark-slate-blue">Philpot v. Scene Entertainment, LLC</a> </td>
+            <td class="is-narrow">
+               CC BY-SA 
+            </td>
+            <td class="number-cell">2019</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/151/" class="has-text-dark-slate-blue">Philpot v. Scripps Media, Inc. et al</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/152/" class="has-text-dark-slate-blue">Philpot v. Snopes Media Group Inc.</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/98/" class="has-text-dark-slate-blue">Philpot v. Toledo Radio, LLC</a> </td>
+            <td class="is-narrow">
+               CC BY 2.0 
+            </td>
+            <td class="number-cell">2017</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/153/" class="has-text-dark-slate-blue">Philpot v. Universal Media, Inc.</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/154/" class="has-text-dark-slate-blue">Philpot v. Vivid Seats LLC</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 
+            </td>
+            <td class="number-cell">2021</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/99/" class="has-text-dark-slate-blue">Philpot v. WKMS/Murray State University</a> </td>
+            <td class="is-narrow">
+               CC BY 2.0 
+            </td>
+            <td class="number-cell">2016</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/100/" class="has-text-dark-slate-blue">Philpot v. World Public Library Association</a> </td>
+            <td class="is-narrow">
+               <span class="has-text-grey">Unknown</span>
+              
+            </td>
+            <td class="number-cell">2019</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/27/" class="has-text-dark-slate-blue">Philpot v. WOS, Inc.</a> </td>
+            <td class="is-narrow">
+               BY-SA 3.0 unported 
+            </td>
+            <td class="number-cell">2019</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/101/" class="has-text-dark-slate-blue">Pierce v. Lifezette, Inc.</a> </td>
+            <td class="is-narrow">
+               CC BY 2.0 
+            </td>
+            <td class="number-cell">2021</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/155/" class="has-text-dark-slate-blue">Simon J. Burchett Photography, Inc. v. Infoway LLC</a> </td>
+            <td class="is-narrow">
+               <span class="has-text-grey">Unknown</span>
+              
+            </td>
+            <td class="number-cell">2020</td>
+          </tr>
+        
+          <tr>
+            <td>United States of America</td>
+            <td><a href="/en/cases/7/" class="has-text-dark-slate-blue">Wikimedia Foundation v Internet Brands</a> </td>
+            <td class="is-narrow">
+               CC BY-SA 
+            </td>
+            <td class="number-cell">2012</td>
+          </tr>
+        
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+    
+
+<footer class="main-footer">
+  <div class="container">
+    <div class="columns">
+      <div class="column is-one-third-tablet-only is-one-quarter-desktop">
+        <a href="https://creativecommons.org" class="main-logo margin-bottom-bigger">
+          <span class="has-text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" viewBox="0 0 304 73">
+              <use href="#logomark"></use>
+            </svg>
+          </span>
+        </a>
+        <div>
+          <address class="margin-bottom-normal">Creative Commons<br/>PO Box 1866, Mountain View CA 94042</address>
+          <a href="mailto:info@creativecommons.org" class="mail">info@creativecommons.org</a><br/>
+          <a href="tel://+1-415-429-6753" class="phone">+1-415-429-6753</a>
+        </div>
+        <div class="margin-vertical-large">
+          <a href="https://www.instagram.com/creativecommons" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">instagram</i>
+          </a>
+          <a href="https://www.twitter.com/creativecommons" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">twitter</i>
+          </a>
+          <a href="https://www.facebook.com/creativecommons" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">facebook</i>
+          </a>
+          <a href="https://www.linkedin.com/company/creative-commons/" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">linkedin</i>
+          </a>
+        </div>
+      </div>
+      <div class="column is-two-third-tablet-only is-three-quarters-desktop">
+        <div class="columns">
+          <div class="column is-full">
+            <nav class="footer-navigation">
+              <ul class="menu">
+                <li><a href="/en/" class="menu-item">Home</a></li>
+                <li><a href="/en/cases/" class="menu-item">Cases</a></li>
+                <li><a href="/en/scholarship/" class="menu-item">Scholarship</a></li>
+                <li><a href="/en/faq/" class="menu-item">FAQ</a></li>
+                
+                  <li><a href="/admin/login/" class="menu-item">Login</a></li>
+                
+              </ul>
+            </nav>
+          </div>
+        </div>
+        <div class="columns">
+          <div class="column is-two-thirds">
+            <div class="subscription">
+              <h5 class="b-header">Subscribe to our newsletter</h5>
+              <form class="newsletter">
+                <label for="email" class="is-sr-only">Email</label>
+                <input id="email" type="text" class="input" placeholder="Your email">
+                <input type="submit" value="subscribe" class="button small">
+              </form>
+            </div>
+            <div class="attribution margin-top-bigger">
+              <p class="caption">
+                Except where otherwise <a href="https://creativecommons.org/policies#license" target="_blank" rel="noopener">noted</a>, content on this site is licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International license</a>. <a href="https://creativecommons.org/website-icons" target="_blank" rel="noopener">Icons</a> by <a href="https://fontawesome.com/" target="_blank" rel="noopener">Font Awesome</a>.
+              </p>
+              <div class="margin-top-smaller">
+                <i class="icon margin-right-small is-size-4">cclogo</i>
+                <i class="icon margin-right-small is-size-4">ccby</i>
+              </div>
+            </div>
+          </div>
+          <div class="column is-one-third">
+            <aside class="donate-section">
+              <h5>Our work relies on you!</h5>
+              <p>Help us keep the internet free and open.</p>
+              <a class="button small donate" href="http://creativecommons.org/donate">
+                <i class="icon cc-letterheart margin-right-small is-size-5 padding-top-smaller"></i>
+                Donate now
+              </a>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    <script>
+      // This script load Vocabulary's assets
+      const getFullyQualifiedUrl = (path, version) => {
+        let baseUrl = "https://unpkg.com/@creativecommons/vocabulary"
+        if (version) { baseUrl = `${baseUrl}@${version}` }
+        return `${baseUrl}/${path}`
+      }
+
+      const patchAssetIntoDom = (asset, version=null) => {
+        const ajax = new XMLHttpRequest();
+        ajax.open("GET", getFullyQualifiedUrl(asset, version), true);
+        ajax.onload = () => {
+        var div = document.createElement("div");
+          // Render SVG in the page
+          div.innerHTML = ajax.responseText;
+          div.style.display = 'none';
+          document.body.insertBefore(div, document.body.childNodes[0]);
+        }
+
+        ajax.send();
+      }
+      patchAssetIntoDom('assets/logos/cc/logomark.svg');
+
+      // Allow toggle dropdown of the navbar burger menu
+      const burgerMenu = document.getElementsByClassName('navbar-burger')[0];
+      burgerMenu.addEventListener('click', () => {
+          const menu = document.getElementsByClassName('navbar-menu')[0];
+          menu.classList.toggle('is-active');
+          burgerMenu.classList.toggle('is-active');
+          burgerMenu.setAttribute('aria-expanded', burgerMenu.classList.contains('is-active'));
+      })
+    </script>
+    
+  <script src="/static/listing.f5c5ddcb3628.js" defer></script>
+
+  </body>
+</html>

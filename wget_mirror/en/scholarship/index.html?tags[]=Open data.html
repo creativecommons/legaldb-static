@@ -1,0 +1,357 @@
+
+
+
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta name="author" content="Creative Commons"/>
+    <meta name="description" content="This database contains case law and legal scholarship about CC licenses and the issues that relate to their enforceability and interpretation."/>
+    <!-- TODO: Decide whether the keywords in the meta tag need to be translated -->
+    <meta name="keywords" content="Creative Commons, legal database, case law, CC licenses, legal scholarship, enforceability, legal tools, open access, intellectual property"/>
+    <title>CC Legal Database</title>
+    <link rel="icon" href="../../static/favicon.9dc391509c85.ico"/>
+    <link rel="stylesheet" href="../../static/webpack_files/css/index.0dcf93c8089a.css" type="text/css" media="all">
+    <meta property="og:url" content="https://legaldb.creativecommons.org/" />
+    <meta property="og:title" content="Creative Commons Legal Database" />
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Explore the Creative Commons Legal Database, a comprehensive resource on legal cases and disputes related to Creative Commons tools and licenses. This database includes case law and legal scholarship that relates to Creative Commons legal tools." />
+    <meta property="og:image" content="/static/cc_legal_db.90500d736a91.png" />
+    <meta property="og:locale" content="" />
+  </head>
+  <body>
+    
+
+<header class="container">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="has-text-black" href="../../index.html">
+        <img src="../../static/logo.d6336c44eac1.svg" alt="CC legal database logo">
+      </a>
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+    <div class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="../cases/index.html">Cases</a>
+        <a class="navbar-item" href="index.html">Scholarship</a>
+        <a class="navbar-item" href="../faq/index.html">FAQ</a>
+
+        <!-- Language Dropdown -->
+        <div class="navbar-item">
+          <form action="https://legaldb.creativecommons.org/set_language/" method="post">
+            <input type="hidden" name="csrfmiddlewaretoken" value="xy6FkiaYPCIslYYq0GELIqGPLwSNL4MFTO0Cq72k72SP4AOwuwhAVNCwvrYs6uYI">
+            <div class="select">
+              <select name="language" onchange="this.form.submit()" aria-label="Select language">
+                <option disabled>Languages available</option>
+                
+                
+                
+                  <option value="en"
+                          selected>
+                    English
+                  </option>
+                
+                  <option value="es"
+                          >
+                    Spanish
+                  </option>
+                
+              </select>
+            </div>
+            <input type="hidden" name="next" value="/en/scholarship/">
+          </form>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+    
+<section class="hero scholarship">
+  <div class="container">
+    
+
+<nav class="breadcrumb caption bold" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="../../index.html">Home</a></li>
+
+    
+      <li class="is-active"  aria-current="page"><a>Scholarship</a></li>
+
+    
+  </ul>
+</nav>
+
+
+    <h1 class="hero-title title is-2">Scholarship</h1>
+   <div class="case-holder">
+    <div class="contribute-card">
+      <article class="card entry-post link no-border">
+        <a href="https://legaldb.creativecommons.org/en/scholarship/submit/" class="has-background-forest-green">
+          <span class="card-content has-bottom-link">
+            <h2 class="card-title">Contribute</h2>
+            <span class="content">Do you want to submit a scholarly article to the database?</span>
+            <strong class="link-arrow">Submit an article <i class="icon chevron-right"></i></strong>
+          </span>
+        </a>
+      </article>
+    </div>
+    <p class="hero-description body-big">
+      Here you will find information on academic scholarship that addresses Creative Commons legal tools or the legal issues that affect them. Click on the link to the article for more details.
+    </p>
+   </div>
+  </div>
+</section>
+
+<section class="scholarships">
+  <div class="container">
+    <form id="search" role="search" method="get">
+      
+
+<section class="columns is-gapless is-vcentered margin-top-big margin-bottom-small" aria-label="Search and Filters">
+  <div class="column is-8">
+    <div role="search" method="get" class="field has-addons" aria-label="Search form">
+    <div class="field has-addons">
+      <div class="control has-icons-left search-input">
+        <label for="id_keywords" class="is-sr-only">Search: </label>
+          
+          <input type="text" name="keywords" minlength="3" placeholder="Search for..." class="input" id="id_keywords">
+        <span class="icon is-left"><i class="icon search"></i></span>
+      </div>
+      <div class="control is-4">
+        <button type="submit" class="button small">Search</button>
+      </div>
+    </div>
+    
+  </div>
+  <div class="column">
+    <strong id="tags-filter" class="tags-filter margin-left-normal">
+      <span id="tags-hide">Hide topic filters <i class="icon chevron-up"></i></span>
+      <span id="tags-show" class="is-hidden">Show topic filters <i class="icon chevron-down"></i></span>
+    </strong>
+  </div>
+</section>
+
+
+      <div id="tags" aria-expanded="true">
+      
+        <label for="tag-check-1" id="tag-label-1"
+               class="button tag scholarship margin-right-small margin-vertical-smaller">
+          3D printing
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-1"
+                 value="3D printing"
+                 
+                 hidden>
+        </label>
+      
+        <label for="tag-check-2" id="tag-label-2"
+               class="button tag scholarship margin-right-small margin-vertical-smaller">
+          Moral rights
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-2"
+                 value="Moral rights"
+                 
+                 hidden>
+        </label>
+      
+        <label for="tag-check-3" id="tag-label-3"
+               class="button tag scholarship margin-right-small margin-vertical-smaller">
+          Open access
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-3"
+                 value="Open access"
+                 
+                 hidden>
+        </label>
+      
+        <label for="tag-check-4" id="tag-label-4"
+               class="button tag scholarship margin-right-small margin-vertical-smaller selected">
+          Open data
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-4"
+                 value="Open data"
+                  checked
+                 hidden>
+        </label>
+      
+        <label for="tag-check-5" id="tag-label-5"
+               class="button tag scholarship margin-right-small margin-vertical-smaller">
+          Open design
+          <input type="checkbox" class="tag__check" name="tags[]"
+                 id="tag-check-5"
+                 value="Open design"
+                 
+                 hidden>
+        </label>
+      
+      </div>
+    </form>
+
+    <div class="margin-vertical-big table-container">
+      <table class="table is-bordered is-striped is-fullwidth">
+        <thead>
+          <tr>
+            <th>Year of publication</th>
+            <th>Title</th>
+            
+            <th>Author(s)</th>
+            <th>License</th>
+          </tr>
+        </thead>
+        <tbody>
+        
+          <tr>
+            <td class="number-cell">2013</td>
+            <td><a href="5/index.html" class="has-text-dark-slate-blue">Safe to be Open: Study on the Protection of Research Data and Recommendatiosn for Access and Usage</a></td>
+            <td>Dietr, Nil and Guibault, Lucie and Margoni, Thomas and Siewicz, Krzysztof and Spindler, Gerald and Wiebe, Andreas</td>
+            <td class="is-narrow">
+               <span class="has-text-grey">Unknown</span>
+              
+            </td>
+          </tr>
+        
+          <tr>
+            <td class="number-cell">2012</td>
+            <td><a href="4/index.html" class="has-text-dark-slate-blue">Open licensing and databases</a></td>
+            <td>Simone Aliprandi</td>
+            <td class="is-narrow">
+               <span class="has-text-grey">Unknown</span>
+              
+            </td>
+          </tr>
+        
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+    
+
+<footer class="main-footer">
+  <div class="container">
+    <div class="columns">
+      <div class="column is-one-third-tablet-only is-one-quarter-desktop">
+        <a href="https://creativecommons.org" class="main-logo margin-bottom-bigger">
+          <span class="has-text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" viewBox="0 0 304 73">
+              <use href="#logomark"></use>
+            </svg>
+          </span>
+        </a>
+        <div>
+          <address class="margin-bottom-normal">Creative Commons<br/>PO Box 1866, Mountain View CA 94042</address>
+          <a href="mailto:info@creativecommons.org" class="mail">info@creativecommons.org</a><br/>
+          <a href="tel://+1-415-429-6753" class="phone">+1-415-429-6753</a>
+        </div>
+        <div class="margin-vertical-large">
+          <a href="https://www.instagram.com/creativecommons" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">instagram</i>
+          </a>
+          <a href="https://www.twitter.com/creativecommons" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">twitter</i>
+          </a>
+          <a href="https://www.facebook.com/creativecommons" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">facebook</i>
+          </a>
+          <a href="https://www.linkedin.com/company/creative-commons/" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">linkedin</i>
+          </a>
+        </div>
+      </div>
+      <div class="column is-two-third-tablet-only is-three-quarters-desktop">
+        <div class="columns">
+          <div class="column is-full">
+            <nav class="footer-navigation">
+              <ul class="menu">
+                <li><a href="../../index.html" class="menu-item">Home</a></li>
+                <li><a href="../cases/index.html" class="menu-item">Cases</a></li>
+                <li><a href="index.html" class="menu-item">Scholarship</a></li>
+                <li><a href="../faq/index.html" class="menu-item">FAQ</a></li>
+                
+                  <li><a href="https://legaldb.creativecommons.org/admin/login/" class="menu-item">Login</a></li>
+                
+              </ul>
+            </nav>
+          </div>
+        </div>
+        <div class="columns">
+          <div class="column is-two-thirds">
+            <div class="subscription">
+              <h5 class="b-header">Subscribe to our newsletter</h5>
+              <form class="newsletter">
+                <label for="email" class="is-sr-only">Email</label>
+                <input id="email" type="text" class="input" placeholder="Your email">
+                <input type="submit" value="subscribe" class="button small">
+              </form>
+            </div>
+            <div class="attribution margin-top-bigger">
+              <p class="caption">
+                Except where otherwise <a href="https://creativecommons.org/policies#license" target="_blank" rel="noopener">noted</a>, content on this site is licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International license</a>. <a href="https://creativecommons.org/website-icons" target="_blank" rel="noopener">Icons</a> by <a href="https://fontawesome.com/" target="_blank" rel="noopener">Font Awesome</a>.
+              </p>
+              <div class="margin-top-smaller">
+                <i class="icon margin-right-small is-size-4">cclogo</i>
+                <i class="icon margin-right-small is-size-4">ccby</i>
+              </div>
+            </div>
+          </div>
+          <div class="column is-one-third">
+            <aside class="donate-section">
+              <h5>Our work relies on you!</h5>
+              <p>Help us keep the internet free and open.</p>
+              <a class="button small donate" href="http://creativecommons.org/donate">
+                <i class="icon cc-letterheart margin-right-small is-size-5 padding-top-smaller"></i>
+                Donate now
+              </a>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    <script>
+      // This script load Vocabulary's assets
+      const getFullyQualifiedUrl = (path, version) => {
+        let baseUrl = "https://unpkg.com/@creativecommons/vocabulary"
+        if (version) { baseUrl = `${baseUrl}@${version}` }
+        return `${baseUrl}/${path}`
+      }
+
+      const patchAssetIntoDom = (asset, version=null) => {
+        const ajax = new XMLHttpRequest();
+        ajax.open("GET", getFullyQualifiedUrl(asset, version), true);
+        ajax.onload = () => {
+        var div = document.createElement("div");
+          // Render SVG in the page
+          div.innerHTML = ajax.responseText;
+          div.style.display = 'none';
+          document.body.insertBefore(div, document.body.childNodes[0]);
+        }
+
+        ajax.send();
+      }
+      patchAssetIntoDom('assets/logos/cc/logomark.svg');
+
+      // Allow toggle dropdown of the navbar burger menu
+      const burgerMenu = document.getElementsByClassName('navbar-burger')[0];
+      burgerMenu.addEventListener('click', () => {
+          const menu = document.getElementsByClassName('navbar-menu')[0];
+          menu.classList.toggle('is-active');
+          burgerMenu.classList.toggle('is-active');
+          burgerMenu.setAttribute('aria-expanded', burgerMenu.classList.contains('is-active'));
+      })
+    </script>
+    
+  <script src="../../static/listing.f5c5ddcb3628.js" defer></script>
+
+  </body>
+</html>

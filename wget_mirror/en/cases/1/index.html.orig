@@ -1,0 +1,274 @@
+
+
+
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta name="author" content="Creative Commons"/>
+    <meta name="description" content="This database contains case law and legal scholarship about CC licenses and the issues that relate to their enforceability and interpretation."/>
+    <!-- TODO: Decide whether the keywords in the meta tag need to be translated -->
+    <meta name="keywords" content="Creative Commons, legal database, case law, CC licenses, legal scholarship, enforceability, legal tools, open access, intellectual property"/>
+    <title>CC Legal Database</title>
+    <link rel="icon" href="/static/favicon.9dc391509c85.ico"/>
+    <link rel="stylesheet" href="/static/webpack_files/css/index.0dcf93c8089a.css" type="text/css" media="all">
+    <meta property="og:url" content="https://legaldb.creativecommons.org/" />
+    <meta property="og:title" content="Creative Commons Legal Database" />
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Explore the Creative Commons Legal Database, a comprehensive resource on legal cases and disputes related to Creative Commons tools and licenses. This database includes case law and legal scholarship that relates to Creative Commons legal tools." />
+    <meta property="og:image" content="/static/cc_legal_db.90500d736a91.png" />
+    <meta property="og:locale" content="" />
+  </head>
+  <body>
+    
+
+<header class="container">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="has-text-black" href="/en/">
+        <img src="/static/logo.d6336c44eac1.svg" alt="CC legal database logo">
+      </a>
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+    <div class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="/en/cases/">Cases</a>
+        <a class="navbar-item" href="/en/scholarship/">Scholarship</a>
+        <a class="navbar-item" href="/en/faq/">FAQ</a>
+
+        <!-- Language Dropdown -->
+        <div class="navbar-item">
+          <form action="/set_language/" method="post">
+            <input type="hidden" name="csrfmiddlewaretoken" value="IkhKNWvIhaIxnwJAVVisqhJXfh1wdB9kSrrW2CeLn4zxpRyTwKDTMapGd4UJ9gAZ">
+            <div class="select">
+              <select name="language" onchange="this.form.submit()" aria-label="Select language">
+                <option disabled>Languages available</option>
+                
+                
+                
+                  <option value="en"
+                          selected>
+                    English
+                  </option>
+                
+                  <option value="es"
+                          >
+                    Spanish
+                  </option>
+                
+              </select>
+            </div>
+            <input type="hidden" name="next" value="/en/cases/1/">
+          </form>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+    
+<section class="hero case" aria-label="Linchôdmapwa v L&#x27;asbl Festival de Theatre de Spa">
+  <div class="container">
+    
+
+<nav class="breadcrumb caption bold" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="/en/">Home</a></li>
+
+    
+      <li><a href="/en/cases/">Cases</a></li>
+      <li class="is-active"  aria-current="page"><a>Case Detail</a></li>
+
+    
+  </ul>
+</nav>
+
+
+    <h2 class="hero-title b-header">Linchôdmapwa v L&#x27;asbl Festival de Theatre de Spa</h2>
+  </div>
+</section>
+<section class="details">
+  <div class="container">
+    <div class="columns">
+      <aside class="column is-one-third" aria-label="Case Details">
+        <div class="margin-bottom-bigger">
+          <h4 class="b-header margin-bottom-small">Country</h4>
+          <p>Belgium</p>
+        </div>
+
+        <div class="margin-bottom-bigger">
+          
+          <h4 class="b-header margin-bottom-small">Court(s)</h4>
+          <p>Le Tribunal de Premiere Instance (court of first instance)</p>
+        </div>
+
+        <div class="margin-bottom-bigger">
+          <h4 class="b-header margin-bottom-small">Year of resolution</h4>
+          <p>2010
+          </p>
+        </div>
+
+        <div class="margin-bottom-bigger">
+          <h4 class="b-header margin-bottom-small">Relevant materials</h4>
+          <ul class="links-list">
+          
+            <li class="margin-vertical-small">
+              <b>Decision</b>:
+              <a href="https://wiki.creativecommons.org/images/f/f6/2010-10-26_A%27cision-trib.-Nivelles-Lichodmapwa.pdf">
+                https://wiki.creativecommons.org/images/f/f6/2010-10-26_A%27cision-trib.-Nivelles-Lichodmapwa.pdf
+               
+            </a>
+            </li>
+          
+          </ul>
+        </div>
+      </aside>
+      <article class="column is-two-thirds" aria-label="Case Information">
+        <h3 class="b-header margin-bottom-small">Background information</h3>
+        <p>In 2004, the Belgian band Lichôdmapwa released the song “Abatchouck” under CC BY-NC-ND 2.5 Belgium license. Several years later, one of the band members heard a portion of the song in an advertisement for a theater festival run by a nonprofit organization. Lichôdmapwa contacted the organization to see if they could negotiate a deal. The negotiations failed, and Lichôdmapwa sued the organization for copyright infringement in September 2009.</p>
+        <br/>
+        <h3 class="b-header margin-bottom-small">Case summary</h3>
+        <p>Lichôdmapwa claimed the defendant violated all three conditions of the applicable CC license. The defendant had modified the original work, used the work for commercial purposes, and failed to provide attribution. The defendant claimed it had acted in good faith, arguing that it was unaware of the terms of the CC license. The defendant also argued that since the plaintiff was not a member of the Belgian collecting society, SABAM, they had no rights to collect payments for use of the music.  The court recognized the validity of the Creative Commons license applied to the music, and held that the plaintiff’s decision not to join SABAM and instead to release their music more openly should not prevent them from enforcing their copyright. The court held that the good faith of the defendant was not an excuse for violating the license. As a festival organizer regularly involved in licensing, the court said the defendant should have known to look for and follow the terms of the license. In addition, the court noted that the website from which the theater downloaded the music, http://www.dogmazic.net, clearly mentions the CC license.
+
+On October 28, 2010, the court awarded the plaintiff 1,500 Euros per license condition violated, 4,500 Euros in total.</p>
+        <hr/>
+        
+          <a href="/en/cases/?tags%5B%5D=Attribution" class="button tag case margin-horizontal-small">Attribution</a>
+        
+          <a href="/en/cases/?tags%5B%5D=Music" class="button tag case margin-horizontal-small">Music</a>
+        
+          <a href="/en/cases/?tags%5B%5D=NoDerivatives" class="button tag case margin-horizontal-small">NoDerivatives</a>
+        
+          <a href="/en/cases/?tags%5B%5D=NonCommercial" class="button tag case margin-horizontal-small">NonCommercial</a>
+        
+      </article>
+    </div>
+  </div>
+</section>
+
+    
+
+<footer class="main-footer">
+  <div class="container">
+    <div class="columns">
+      <div class="column is-one-third-tablet-only is-one-quarter-desktop">
+        <a href="https://creativecommons.org" class="main-logo margin-bottom-bigger">
+          <span class="has-text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" viewBox="0 0 304 73">
+              <use href="#logomark"></use>
+            </svg>
+          </span>
+        </a>
+        <div>
+          <address class="margin-bottom-normal">Creative Commons<br/>PO Box 1866, Mountain View CA 94042</address>
+          <a href="mailto:info@creativecommons.org" class="mail">info@creativecommons.org</a><br/>
+          <a href="tel://+1-415-429-6753" class="phone">+1-415-429-6753</a>
+        </div>
+        <div class="margin-vertical-large">
+          <a href="https://www.instagram.com/creativecommons" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">instagram</i>
+          </a>
+          <a href="https://www.twitter.com/creativecommons" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">twitter</i>
+          </a>
+          <a href="https://www.facebook.com/creativecommons" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">facebook</i>
+          </a>
+          <a href="https://www.linkedin.com/company/creative-commons/" class="social has-text-white" target="_blank" rel="noopener">
+            <i class="icon margin-right-small is-size-4">linkedin</i>
+          </a>
+        </div>
+      </div>
+      <div class="column is-two-third-tablet-only is-three-quarters-desktop">
+        <div class="columns">
+          <div class="column is-full">
+            <nav class="footer-navigation">
+              <ul class="menu">
+                <li><a href="/en/" class="menu-item">Home</a></li>
+                <li><a href="/en/cases/" class="menu-item">Cases</a></li>
+                <li><a href="/en/scholarship/" class="menu-item">Scholarship</a></li>
+                <li><a href="/en/faq/" class="menu-item">FAQ</a></li>
+                
+                  <li><a href="/admin/login/" class="menu-item">Login</a></li>
+                
+              </ul>
+            </nav>
+          </div>
+        </div>
+        <div class="columns">
+          <div class="column is-two-thirds">
+            <div class="subscription">
+              <h5 class="b-header">Subscribe to our newsletter</h5>
+              <form class="newsletter">
+                <label for="email" class="is-sr-only">Email</label>
+                <input id="email" type="text" class="input" placeholder="Your email">
+                <input type="submit" value="subscribe" class="button small">
+              </form>
+            </div>
+            <div class="attribution margin-top-bigger">
+              <p class="caption">
+                Except where otherwise <a href="https://creativecommons.org/policies#license" target="_blank" rel="noopener">noted</a>, content on this site is licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International license</a>. <a href="https://creativecommons.org/website-icons" target="_blank" rel="noopener">Icons</a> by <a href="https://fontawesome.com/" target="_blank" rel="noopener">Font Awesome</a>.
+              </p>
+              <div class="margin-top-smaller">
+                <i class="icon margin-right-small is-size-4">cclogo</i>
+                <i class="icon margin-right-small is-size-4">ccby</i>
+              </div>
+            </div>
+          </div>
+          <div class="column is-one-third">
+            <aside class="donate-section">
+              <h5>Our work relies on you!</h5>
+              <p>Help us keep the internet free and open.</p>
+              <a class="button small donate" href="http://creativecommons.org/donate">
+                <i class="icon cc-letterheart margin-right-small is-size-5 padding-top-smaller"></i>
+                Donate now
+              </a>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    <script>
+      // This script load Vocabulary's assets
+      const getFullyQualifiedUrl = (path, version) => {
+        let baseUrl = "https://unpkg.com/@creativecommons/vocabulary"
+        if (version) { baseUrl = `${baseUrl}@${version}` }
+        return `${baseUrl}/${path}`
+      }
+
+      const patchAssetIntoDom = (asset, version=null) => {
+        const ajax = new XMLHttpRequest();
+        ajax.open("GET", getFullyQualifiedUrl(asset, version), true);
+        ajax.onload = () => {
+        var div = document.createElement("div");
+          // Render SVG in the page
+          div.innerHTML = ajax.responseText;
+          div.style.display = 'none';
+          document.body.insertBefore(div, document.body.childNodes[0]);
+        }
+
+        ajax.send();
+      }
+      patchAssetIntoDom('assets/logos/cc/logomark.svg');
+
+      // Allow toggle dropdown of the navbar burger menu
+      const burgerMenu = document.getElementsByClassName('navbar-burger')[0];
+      burgerMenu.addEventListener('click', () => {
+          const menu = document.getElementsByClassName('navbar-menu')[0];
+          menu.classList.toggle('is-active');
+          burgerMenu.classList.toggle('is-active');
+          burgerMenu.setAttribute('aria-expanded', burgerMenu.classList.contains('is-active'));
+      })
+    </script>
+    
+  </body>
+</html>
