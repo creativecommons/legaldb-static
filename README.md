@@ -1,6 +1,7 @@
 # legaldb
 
-Static copy of the CC Legal Database: curated repository of Case Law and Scholarship data from around the world.
+Static copy of the CC Legal Database: curated repository of Case Law and
+Scholarship data from around the world.
 
 > [!IMPORTANT]
 > The [LegalDB.creativecommons.org][legaldb] website is now a static copy. The
@@ -33,11 +34,11 @@ See [`CONTRIBUTING.md`][org-contrib].
 ## Original website
 
 The original website was a Django application:
-- [creativecommons/legaldb][legaldb-archive]: _CC Legal Database: curated
+- [cc-archive/legaldb][legaldb-archive]: _CC Legal Database: curated
   repository of Case Law and Scholarship data from around the world in a Django
   based website._
 
-[legaldb-archive]: https://github.com/creativecommons/legaldb
+[legaldb-archive]: https://github.com/cc-archive/legaldb
 
 
 ## Copying & License
